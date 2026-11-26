@@ -643,6 +643,11 @@ input:focus {
     page-break-inside: avoid;
   }
 
+  article table {
+    display: table;
+    white-space: normal;
+  }
+
   th {
     background: #f0f0f0;
     color: #000;

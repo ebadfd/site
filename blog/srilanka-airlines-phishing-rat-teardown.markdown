@@ -13,7 +13,7 @@ tags:
 
 In early March 2026, a phishing APK targeting Sri Lankan citizens surfaced. It posed as the official SriLankan Airlines app, distributed through a convincing fake landing page. Underneath, it was a fully-featured Android banking RAT — live camera streaming, SMS interception, screen recording, bank credential overlays, and full remote device control. At the time of our analysis, the C2 server was live with active victim surveillance and hundreds of gigabytes of exfiltrated data.
 
-This research was conducted by the team at [Loomzy](https://loomzy.io/security). This post walks through the full teardown — from the phishing page, through Ghidra-based binary analysis, to writing a working C2 client.
+This research was conducted by the team at [Vaptrix](https://vaptrix.app). This post walks through the full teardown — from the phishing page, through Ghidra-based binary analysis, to writing a working C2 client.
 
 ---
 
@@ -1270,9 +1270,9 @@ The APK sample, `OoooooOooo` bytecode payload, and `libdpt.so` (arm/arm64) are a
 
 ---
 
-<alert type="success" message="Looking for a cybersecurity partner? We help organizations run audits, penetration tests, and security engagements." > </alert>
+<alert type="success" message="Need a second set of eyes on your security? We consult with organizations and help with code audits." > </alert>
 
-Reach out to us at [hello@loomzy.io](mailto:hello@loomzy.io) to get started.
+If the analysis above is the level of depth you want pointed at your own systems, write to us at [hello@vaptrix.app](mailto:hello@vaptrix.app).
 
 ---
 

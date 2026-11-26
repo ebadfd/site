@@ -27,6 +27,7 @@ pub fn render(input: &str) -> Result<String> {
     options.extension.superscript = true;
     options.extension.strikethrough = true;
     options.extension.footnotes = true;
+    options.extension.header_ids = Some(String::new());
 
     options.render.unsafe_ = true;
 
